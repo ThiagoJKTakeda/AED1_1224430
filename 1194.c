@@ -1,3 +1,13 @@
+/* --------------------------------------------------------------------------
+Disciplina  : Algortimo e Estrutura de Dados 2026S1
+Nome        : Thiago Jun Kimura Takeda
+Linguagem   : C
+Problema    : https://judge.beecrowd.com/pt/problems/view/1194
+Data        : 06/12/2026
+Objetivo    : Escrever a sequencia posfixa a partir da prefixa e da infixa.
+Dificuldade : Entender a lógica do exercício.
+Uso de IA   : Entender como a prefixa, a infixa e a posfixa eram escritas.
+-------------------------------------------------------------------------- */
 #include <stdio.h>
 #include <stdlib.h>
 
