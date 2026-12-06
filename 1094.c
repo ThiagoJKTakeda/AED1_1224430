@@ -1,3 +1,13 @@
+/* --------------------------------------------------------------------------
+Disciplina  : Algortimo e Estrutura de Dados 2026S1
+Nome        : Thiago Jun Kimura Takeda
+Linguagem   : C
+Problema    : https://judge.beecrowd.com/pt/problems/view/1094
+Data        : 06/12/2026
+Objetivo    : 
+Dificuldade : 
+Uso de IA   : 
+-------------------------------------------------------------------------- */
 #include <stdio.h>
 
 int main(){
