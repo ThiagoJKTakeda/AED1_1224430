@@ -1,3 +1,13 @@
+/* --------------------------------------------------------------------------
+Disciplina  : Algortimo e Estrutura de Dados 2026S1
+Nome        : Thiago Jun Kimura Takeda
+Linguagem   : C
+Problema    : https://judge.beecrowd.com/pt/problems/view/1191
+Data        : 07/12/2026
+Objetivo    : Imprimir todos os componentes de um grafo não direcionado.
+Dificuldade : Aplicar o DFS e com os componentes conexos.
+Uso de IA   : Entender o DFS.
+-------------------------------------------------------------------------- */
 #include <stdio.h>
 #include <string.h>
 
