@@ -1,3 +1,13 @@
+/* --------------------------------------------------------------------------
+Disciplina  : Algortimo e Estrutura de Dados 2026S1
+Nome        : Thiago Jun Kimura Takeda
+Linguagem   : C
+Problema    : https://judge.beecrowd.com/pt/problems/view/1557
+Data        : 07/12/2026
+Objetivo    : preecncher matrizes de tamanho n com valores de 2^(î+j).
+Dificuldade : Usar alocação dinâmica de matriz.
+Uso de IA   : Correçao de erros pontuais.
+-------------------------------------------------------------------------- */
 #include <stdio.h>
 #include <stdlib.h>
 
