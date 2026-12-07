@@ -1,3 +1,13 @@
+/* --------------------------------------------------------------------------
+Disciplina  : Algortimo e Estrutura de Dados 2026S1
+Nome        : Thiago Jun Kimura Takeda
+Linguagem   : C
+Problema    : https://judge.beecrowd.com/pt/problems/view/1466
+Data        : 06/12/2026
+Objetivo    : Imprimir os valores da árvore utilizando o percurso BFS.
+Dificuldade : Entender o que é o percurso BFS.
+Uso de IA   : Entender o BFS.
+-------------------------------------------------------------------------- */
 #include <stdio.h>
 #include <stdlib.h>
 
