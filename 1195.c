@@ -4,9 +4,9 @@ Nome        : Thiago Jun Kimura Takeda
 Linguagem   : C
 Problema    : https://judge.beecrowd.com/pt/problems/view/1195
 Data        : 06/12/2026
-Objetivo    : 
-Dificuldade : 
-Uso de IA   : 
+Objetivo    : Construir uma árvore binária.
+Dificuldade : Implementar as funções de árvore binária.
+Uso de IA   : Implementar as funções de árvore binária.
 -------------------------------------------------------------------------- */
 #include <stdio.h>
 #include <stdlib.h>
