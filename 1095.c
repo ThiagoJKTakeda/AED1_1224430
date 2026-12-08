@@ -1,3 +1,13 @@
+/* --------------------------------------------------------------------------
+Disciplina  : Algortimo e Estrutura de Dados 2026S1
+Nome        : Thiago Jun Kimura Takeda
+Linguagem   : C
+Problema    : https://judge.beecrowd.com/pt/problems/view/1095
+Data        : 15/11/2026
+Objetivo    : Fazer uma sequência de acordo com o exemplo do exercício.
+Dificuldade : 
+Uso de IA   : 
+-------------------------------------------------------------------------- */
 #include <stdio.h>
  
 int main() {
